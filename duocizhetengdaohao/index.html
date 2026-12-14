@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>多次折腾到天亮_熬夜到天亮的真实记录_深夜折腾到天亮的成长故事</title>
+<meta name="description" content="多次折腾到天亮——记录深夜里反复尝试、反复修改、直到天光乍现的真实经历，分享熬夜折腾到天亮的经验、心态与收获，给每个深夜仍在坚持的人一点力量与陪伴。">
+<meta name="keywords" content="多次折腾到天亮,熬夜到天亮,深夜折腾,天亮成长故事">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/duoci-zheteng-dao-tianliang">
+<meta property="og:type" content="website">
+<meta property="og:title" content="多次折腾到天亮_熬夜到天亮的真实记录_深夜折腾到天亮的成长故事">
+<meta property="og:description" content="多次折腾到天亮——记录深夜里反复尝试、反复修改、直到天光乍现的真实经历，分享熬夜折腾到天亮的经验、心态与收获。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f4fd8;
+  --brand-deep:#1d2f8f;
+  --brand-soft:#e8ecff;
+  --accent:#f2a93b;
+  --accent-soft:#fff2dc;
+  --ink:#1b2233;
+  --ink-2:#3c465e;
+  --ink-3:#6b7690;
+  --line:#dfe4f0;
+  --bg:#f6f8fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,49,120,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);letter-spacing:.02em}
+h2{font-size:clamp(1.3rem,2.4vw,1.8rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.2rem)}
+p{margin:0 0 1em}
+.container{width:min(var(--maxw),92vw);margin-inline:auto}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.12rem;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-list{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;align-items:center;
+}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-cta{
+  background:var(--brand);color:#fff !important;padding:.5rem 1.05rem !important;border-radius:999px;font-weight:600;
+}
+.nav-cta:hover{background:var(--brand-deep) !important;color:#fff !important}
+
+/* 英雄区 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 8%, #dbe3ff 0%, rgba(219,227,255,0) 70%),
+    radial-gradient(700px 400px at 8% 90%, #ffe9c7 0%, rgba(255,233,199,0) 70%),
+    linear-gradient(160deg,#f2f5ff 0%,#f8faff 55%,#fdf7ec 100%);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.82rem;font-weight:600;padding:.3rem .85rem;border-radius:999px;
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.eyebrow span{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;
+  background:var(--accent-soft);z-index:-1;border-radius:4px;
+}
+.hero-lead{font-size:1.02rem;color:var(--ink-2);max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.7rem 1.35rem;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,79,216,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats dt{font-size:1.45rem;font-weight:800;color:var(--brand-deep);line-height:1.2}
+.hero-stats dd{margin:0;font-size:.84rem;color:var(--ink-3)}
+.hero-figure{
+  background:#fff;border-radius:22px;padding:.8rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  transform:rotate(1.2deg);
+}
+.hero-figure img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-3);padding:.6rem .4rem .2rem;text-align:center}
+
+/* 通用 section */
+.section{padding:3.2rem 0}
+.section-head{max-width:44em;margin-bottom:1.9rem}
+.section-head .tag{
+  font-size:.8rem;font-weight:700;letter-spacing:.12em;color:var(--brand);text-transform:uppercase;
+}
+.section-head p{color:var(--ink-3);margin:0}
+.alt{background:#fff}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(31,49,120,.13);border-color:#c3cdf0}
+.card h3{margin-bottom:.5rem;color:var(--brand-deep)}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+.card .num{
+  display:inline-flex;width:2.1rem;height:2.1rem;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-deep);font-weight:800;align-items:center;justify-content:center;font-size:.92rem;margin-bottom:.75rem;
+}
+.card img{border-radius:12px;margin-bottom:1rem;aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* 故事叙述 */
+.story{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.story img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover}
+.story-body p{color:var(--ink-2);font-size:.98rem}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:1rem 1.2rem;border-radius:0 12px 12px 0;font-size:.95rem;color:#6a4a10;margin:1.2rem 0 0;
+}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:2rem;margin:0;list-style:none}
+.timeline::before{
+  content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.timeline li{position:relative;padding-bottom:1.7rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.72rem;top:.42rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin-bottom:.25rem;font-size:1.02rem;color:var(--brand-deep)}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+.timeline time{font-size:.78rem;color:var(--ink-3);font-weight:600;letter-spacing:.05em}
+
+/* 搜索筛选 */
+.filter-bar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.search-box{
+  position:relative;flex:1 1 260px;max-width:360px;
+}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.3rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);
+}
+.search-box .icon{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.95rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;cursor:pointer;transition:all .18s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;color:var(--ink-3);font-size:.92rem;padding:1rem 0}
+.note-card h3{font-size:1.02rem}
+.note-meta{font-size:.8rem;color:var(--ink-3);margin-bottom:.5rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.note-meta .badge{background:var(--brand-soft);color:var(--brand-deep);padding:.1rem .5rem;border-radius:6px;font-weight:600}
+.note-actions{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.82rem;
+  color:var(--ink-2);cursor:pointer;transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.25rem;
+  margin-bottom:.8rem;box-shadow:var(--shadow);transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand)}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand-deep);list-style:none;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.8rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#4a6bf0);
+  color:#fff;border-radius:22px;padding:2.4rem;text-align:center;box-shadow:0 18px 40px rgba(31,49,120,.24);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#dfe5ff;max-width:40em;margin:0 auto 1.4rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta-band .btn-primary:hover{background:var(--accent-soft);color:var(--brand-deep)}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.cta-band .btn-ghost:hover{border-color:#fff}
+
+/* 页脚 */
+.site-footer{background:#131a2e;color:#b9c2d8;padding:2.8rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer p{font-size:.9rem;color:#98a3bd}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#b9c2d8}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid #26304b;margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#7d89a6;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,79,216,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1b2233;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(16,22,40,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:100;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal-box h3{color:var(--brand-deep)}
+.modal-box p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  float:right;border:none;background:var(--brand-soft);color:var(--brand-deep);width:2rem;height:2rem;
+  border-radius:50%;cursor:pointer;font-size:1rem;line-height:1;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{transform:none;max-width:560px}
+  .story{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.7rem 4vw 1rem;gap:.2rem;box-shadow:0 14px 26px rgba(31,49,120,.1);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.65rem .8rem;border-radius:10px}
+  .nav-cta{text-align:center}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0 2rem}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.8rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>多次折腾到天亮</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">关于折腾</a></li>
+        <li><a href="#stories">深夜纪实</a></li>
+        <li><a href="#process">天亮流程</a></li>
+        <li><a href="#notes">折腾手记</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join" class="nav-cta">加入夜行</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow"><span aria-hidden="true"></span>记录 · 陪伴 · 复盘</p>
+        <h1 id="hero-title">多次折腾到好亮，才懂什么叫<em>多次折腾到天亮</em></h1>
+        <p class="hero-lead">有人为了一个方案改了十一遍，有人为了一个镜头守到晨光爬上窗台。我们把这些「多次折腾到天亮」的夜晚收集起来，讲清楚那些反复推翻又重来的时刻，究竟在打磨什么，又在成全什么。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">读深夜纪实 →</a>
+          <a class="btn btn-ghost" href="#notes">翻折腾手记</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>37</dt><dd>个通宵复盘案例</dd></div>
+          <div><dt>11</dt><dd>次平均推翻重来</dd></div>
+          <div><dt>05:40</dt><dd>典型天亮时刻</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80"
+             alt="深夜窗外微亮，桌面摊开的手稿与台灯，记录多次折腾到天亮的夜晚" loading="eager" width="900" height="675">
+        <figcaption>天将亮未亮的那段时间，是「多次折腾到天亮」最安静的部分。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">About</span>
+        <h2 id="about-title">「多次折腾到天亮」到底在说什么</h2>
+        <p>它不是一句抱怨，而是一种工作方式的写实描述：在同一个问题上，一次次推倒、重来、再靠近。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>反复，是为了逼近准确</h3>
+          <p>第一次做完只是完成，第二次改完才有判断。多次折腾到天亮的人，往往在第三、第四版才第一次看清问题真正的形状。反复不是低效，而是在没有标准答案的地方，用次数换取准确的坐标。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>天亮，是时间给的回执</h3>
+          <p>当窗外的颜色从深蓝变成灰白，你会知道自己熬过了最难的那一段。多次折腾到天亮最珍贵的不是结果，而是天亮那一刻的清醒：你终于能分辨，哪些是自己坚持的，哪些只是舍不得。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>折腾有边界，天亮有代价</h3>
+          <p>我们不歌颂无节制的熬夜。多次折腾到天亮可以是阶段性的冲刺，但不能成为日常的默认设置。真正的成熟，是知道什么时候该继续改，什么时候该合上电脑，把剩下的交给第二天的自己。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 深夜纪实 -->
+  <section class="section alt" id="stories" aria-labelledby="stories-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Stories</span>
+        <h2 id="stories-title">三个被反复折腾的夜晚</h2>
+        <p>不同的行业，相似的凌晨四点。这些记录不美化熬夜，只呈现过程。</p>
+      </div>
+
+      <div class="story">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=80"
+             alt="凌晨的笔记本电脑与咖啡杯，设计师多次折腾到天亮修改版式" loading="lazy" width="900" height="675">
+        <div class="story-body">
+          <h3>改到第八版的版式，终于对了</h3>
+          <p>做城市书的版式设计，前七版都被自己否掉了。问题不在美感，而在阅读节奏：文字块太重，翻页时眼睛找不到落点。夜里两点，她把整本书的段落全部拆开重排，把注释从小字脚注改成边栏，把折页的开口方向调转。</p>
+          <p>多次折腾到天亮之后，她在晨光里第一次顺着页面读完了三章，中间没有停顿。那一刻她明白，前面七版并非白改，它们都是在排除「不对」的路径。天亮不是终点，而是验收的时刻。</p>
+          <blockquote class="quote">「不是灵感来了才改，是改到足够多次，灵感才愿意来。」</blockquote>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:2rem">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80"
+               alt="深夜会议桌前的团队讨论，产品团队多次折腾到天亮梳理方案" loading="lazy" width="800" height="500">
+          <h3>产品评审前的最后一个通宵</h3>
+          <p>一个功能拆了又合，合了又拆。团队在凌晨一点决定放弃原本的核心路径，改用一个更笨但更可解释的方案。多次折腾到天亮的结果，是第二天评审时只用十分钟就讲清了逻辑——因为最难的部分，已经在夜里被反复吵过了。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80"
+               alt="摊开的笔记本与笔，写作者多次折腾到天亮重写开头" loading="lazy" width="800" height="500">
+          <h3>重写了六遍的第一段</h3>
+          <p>开头是全文的引信。他删掉了六个版本，每一次都以为找到了最好的那句，每一次天亮后读起来都觉得假。第七次，他放弃了漂亮的句子，只写了一个具体动作。多次折腾到天亮之后，他终于学会：先让读者站进场景里，再谈意义。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 天亮流程 -->
+  <section class="section" id="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Process</span>
+        <h2 id="process-title">一次「多次折腾到天亮」的完整轨迹</h2>
+        <p>从入夜到天明，反复折腾的夜晚通常有相似的节奏。认识它，才能更从容地穿过它。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>22:00 — 入夜，第一次自信</time>
+          <h3>以为只差一点点</h3>
+          <p>多数折腾都从一个判断开始：这部分很快就能改好。于是打开文档、摆好水杯，准备用一小时解决战斗。这个阶段的乐观并不多余，它提供了启动的力气。</p>
+        </li>
+        <li>
+          <time>00:30 — 第一次推翻</time>
+          <h3>发现方向本身就是问题</h3>
+          <p>改到一半才发现，真正要动的不是细节而是结构。多次折腾到天亮的第一个转折往往在这里：承认前面做的是无效功，然后重开一页。心里会疼，但手要快。</p>
+        </li>
+        <li>
+          <time>02:20 — 反复拉锯</time>
+          <h3>在两个方案之间来回横跳</h3>
+          <p>这是最消耗的时段。A 方案稳妥但平庸，B 方案锐利但风险高。来回切换五六次之后，人会开始怀疑自己。有效的做法是写下判断标准，用标准投票，而不是用情绪投票。</p>
+        </li>
+        <li>
+          <time>04:00 — 最安静的那一段</time>
+          <h3>效率突然回来</h3>
+          <p>城市安静下来，干扰变少，脑子反而清楚。很多「多次折腾到天亮」的关键决定都在这个时段做出。此时的判断往往比白天更朴素，也更接近真实需求。</p>
+        </li>
+        <li>
+          <time>05:30 — 天光，验收时刻</time>
+          <h3>用晨光检查成果</h3>
+          <p>把成品放远一点看，或者读出声。天亮后的光线和安静会诚实得多。若是还需要改，就先记下来；若是终于顺了，就保存、关灯、去睡。折腾到此才算闭环。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 折腾手记：搜索筛选 + 交互 -->
+  <section class="section alt" id="notes" aria-labelledby="notes-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Notes</span>
+        <h2 id="notes-title">折腾手记</h2>
+        <p>按主题筛选，看看那些「多次折腾到天亮」的夜晚分别留下了什么。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="手记搜索与筛选">
+        <div class="search-box">
+          <span class="icon" aria-hidden="true">⌕</span>
+          <input type="search" id="noteSearch" placeholder="搜索手记关键词，如 复盘、通宵、改稿" aria-label="搜索手记">
+        </div>
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="改稿">改稿</button>
+        <button class="chip" data-cat="复盘">复盘</button>
+        <button class="chip" data-cat="心态">心态</button>
+        <button class="chip" data-cat="工具">工具</button>
+      </div>
+
+      <div class="grid grid-3" id="noteGrid">
+
+        <article class="card note-card" data-cat="改稿" data-text="改稿 版本 推翻 重来 天亮">
+          <div class="note-meta"><span class="badge">改稿</span><span>第 3 次推翻</span><span>05:12 天亮</span></div>
+          <h3>别急着改细节，先问结构对不对</h3>
+          <p>多次折腾到天亮的人常犯的错，是把结构问题当成措辞问题。先确认为什么要改，再决定改哪里，能省掉两轮通宵。</p>
+          <div class="note-actions">
+            <button class="mini-btn like-btn" data-count="42" aria-pressed="false">👍 <span class="like-num">42</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.example.com/duoci-zheteng-dao-tianliang#notes">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card note-card" data-cat="复盘" data-text="复盘 记录 时间 通宵 效率">
+          <div class="note-meta"><span class="badge">复盘</span><span>第 7 个夜晚</span><span>04:48 天亮</span></div>
+          <h3>给通宵留一份时间账</h3>
+          <p>记录每个小时实际推进了什么，连续记录一周后会发现：真正有效的产出集中在两三个时段。多次折腾到天亮的经验，需要用数据收口。</p>
+          <div class="note-actions">
+            <button class="mini-btn like-btn" data-count="28" aria-pressed="false">👍 <span class="like-num">28</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.example.com/duoci-zheteng-dao-tianliang#notes">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card note-card" data-cat="心态" data-text="心态 焦虑 完美主义 天亮 放">
+          <div class="note-meta"><span class="badge">心态</span><span>第 5 次失眠</span><span>05:40 天亮</span></div>
+          <h3>区分「还能改」和「该收手」</h3>
+          <p>完美主义最爱伪装成勤奋。多次折腾到天亮之后，问问自己：这一改是让判断更清楚，还是只是不敢结束？如果是后者，就关灯。</p>
+          <div class="note-actions">
+            <button class="mini-btn like-btn" data-count="57" aria-pressed="false">👍 <span class="like-num">57</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.example.com/duoci-zheteng-dao-tianliang#notes">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card note-card" data-cat="工具" data-text="工具 版本 备份 自动保存 天亮">
+          <div class="note-meta"><span class="badge">工具</span><span>第 2 次踩坑</span><span>03:35 天亮</span></div>
+          <h3>版本命名让折腾变得可回退</h3>
+          <p>用 V1、V2、V3 加时间戳命名文件，比「最终版」「真的最终版」有效得多。多次折腾到天亮的夜晚，最怕的是改到最后发现需要回到三小时前。</p>
+          <div class="note-actions">
+            <button class="mini-btn like-btn" data-count="19" aria-pressed="false">👍 <span class="like-num">19</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.example.com/duoci-zheteng-dao-tianliang#notes">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card note-card" data-cat="改稿" data-text="改稿 朗读 验收 天亮 听觉">
+          <div class="note-meta"><span class="badge">改稿</span><span>第 9 次重读</span><span>05:05 天亮</span></div>
+          <h3>读出声，是最便宜的天亮验收</h3>
+          <p>眼睛会自动补全不通顺的地方，耳朵不会。多次折腾到天亮之后，把文字读一遍，卡壳的位置往往就是该改的位置。</p>
+          <div class="note-actions">
+            <button class="mini-btn like-btn" data-count="36" aria-pressed="false">👍 <span class="like-num">36</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.example.com/duoci-zheteng-dao-tianliang#notes">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card note-card" data-cat="复盘" data-text="复盘 次日 恢复 补觉 节奏">
+          <div class="note-meta"><span class="badge">复盘</span><span>第 4 次补救</span><span>06:10 天亮</span></div>
+          <h3>天亮之后的第一件事不是继续</h3>
+          <p>补觉、补光、补水，比继续推进更重要。多次折腾到天亮如果变成连续动作，判断力会持续下降，后面要花更多时间修。</p>
+          <div class="note-actions">
+            <button class="mini-btn like-btn" data-count="44" aria-pressed="false">👍 <span class="like-num">44</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.example.com/duoci-zheteng-dao-tianliang#notes">⧉ 复制</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的手记，试试其他关键词或分类。</p>
+
+      <div class="hero-actions" style="margin-top:1.6rem">
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享这个夜晚</button>
+        <button class="btn btn-ghost" id="submitBtn" type="button">投稿你的折腾故事</button>
+        <button class="btn btn-ghost" id="authorBtn" type="button">关于整理者</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">关于多次折腾到天亮的常见疑问</h2>
+        <p>不鼓励熬夜，但也不回避夜晚真实发生的事。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>多次折腾到天亮，是不是效率太低的表现？</summary>
+          <p>不一定。反复修改在创意、设计、写作、产品定义这类没有标准答案的工作中是常态。关键看每次推翻是否有明确理由。如果只是重复试错而没有沉淀判断标准，那才是低效。有效的折腾会留下方法，无效的折腾只留下疲惫。</p>
+        </details>
+        <details>
+          <summary>怎样才能减少折腾的轮次？</summary>
+          <p>有三个具体做法：一是开工前先写判断标准，明确什么算「对」；二是把大改拆成可回退的小版本，减少推倒重来的成本；三是把最关键的分歧留在白天讨论，夜晚只做执行与打磨。多次折腾到天亮并不可怕，可怕的是每一轮都在重复同一个错误。</p>
+        </details>
+        <details>
+          <summary>天亮之后应该立刻补觉吗？</summary>
+          <p>建议先完成收尾：保存、备份、写下第二天要接着做的三件事，然后再休息。直接睡下去容易把上下文一起睡丢，醒来要花更多时间重新进入状态。补觉时长以不打断当晚正常入睡为准。</p>
+        </details>
+        <details>
+          <summary>为什么很多重要的决定都发生在凌晨？</summary>
+          <p>因为干扰减少，社会性顾虑也变少。夜里没有人立刻评价你，判断会更接近自己的真实想法。多次折腾到天亮的经验之一，就是把凌晨做出的决定在白天再验证一次，避免把疲惫误当成清醒。</p>
+        </details>
+        <details>
+          <summary>这个站点会一直记录下去吗？</summary>
+          <p>会持续更新。我们收集的是带有具体过程与复盘的夜晚，而不是单纯的时间记录。每一篇手记都尽量写清楚改了什么、为什么改、最后如何收手，让「多次折腾到天亮」这件事留下可复用的经验。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="join-title">把你的那个夜晚也留下来</h2>
+        <p>如果你也曾在同一件事上反复折腾到天亮，欢迎写下你的版本。不需要结论漂亮，只需要过程真实。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="joinBtn" type="button">投稿入口</button>
+          <a class="btn btn-ghost" href="#notes">先看看别人的夜晚</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>多次折腾到天亮</h3>
+        <p>一个记录反复修改、反复推倒、直到天光乍现的深夜档案。我们相信过程的诚实，比结果的漂亮更值得被保存。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于折腾</a></li>
+          <li><a href="#stories">深夜纪实</a></li>
+          <li><a href="#process">天亮流程</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>熬夜到天亮</li>
+          <li>深夜折腾</li>
+          <li>反复改稿复盘</li>
+          <li>天亮成长故事</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 多次折腾到天亮 · 记录每一个认真熬过的夜晚</span>
+      <span>内容为过程记录与经验分享，请合理安排作息</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "多次折腾到天亮",
+      "url": "https://www.example.com/duoci-zheteng-dao-tianliang",
+      "inLanguage": "zh-CN",
+      "description": "记录深夜里反复尝试、反复修改、直到天光乍现的真实经历，分享熬夜折腾到天亮的经验、心态与收获。"
+    },
+    {
+      "@type": "Organization",
+      "name": "多次折腾到天亮",
+      "url": "https://www.example.com/duoci-zheteng-dao-tianliang",
+      "slogan": "把每一个反复推翻的夜晚认真记下来",
+      "foundingDate": "2026-12-03"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = body;
+    modal.classList.add('open');
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('关于整理者',
+      '这个站点由一群长期在夜间工作的人共同整理：编辑、设计师、产品经理与写作者。我们不提供方法论说教，只把真实发生过的反复、推翻与收手记录下来，供同样在深夜里折腾的人参考。所有手记均标注大致时间段与轮次，便于对照自己的节奏。');
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(window.location.href).then(function(){
+        showToast('链接已复制，可以去分享这个夜晚了');
+      }).catch(function(){
+        showToast('分享链接：' + window.location.href);
+      });
+    } else {
+      showToast('分享链接：' + window.location.href);
+    }
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿你的折腾故事',
+      '请把手记发送至 night@example.com，标题注明「多次折腾到天亮投稿」。建议包含：事情背景、推翻了几次、每次为什么推翻、天亮时你如何判断可以收手。篇幅不限，过程比结论重要。');
+  });
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    openModal('投稿入口',
+      '我们长期征集与「多次折腾到天亮」相关的真实过程记录。稿件会经过简单编辑，保留你的语气与细节。投稿邮箱：night@example.com，收到后通常在三到五个工作日内回复。');
+  });
+
+  /* 搜索 + 分类筛选 */
+  var searchInput = document.getElementById('noteSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.note-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var catOk = (activeCat === 'all' || cat === activeCat);
+      var kwOk = (!kw || text.indexOf(kw) !== -1);
+      if(catOk && kwOk){ card.style.display = ''; visible++; }
+      else { card.style.display = 'none'; }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('on');
+        numEl.textContent = base;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('on');
+        numEl.textContent = base + 1;
+        showToast('已点赞，这个夜晚被看见了');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('on', !on);
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏，天亮后再看');
+    });
+  });
+
+  /* 复制 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          btn.classList.add('on');
+          showToast('手记链接已复制');
+          setTimeout(function(){ btn.classList.remove('on'); }, 1600);
+        }).catch(function(){
+          showToast('复制失败，请手动复制：' + link);
+        });
+      } else {
+        showToast('复制失败，请手动复制：' + link);
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>

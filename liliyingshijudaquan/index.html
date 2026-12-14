@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>丽丽影视剧大全免费_热播剧集在线观看_影视剧推荐</title>
+<meta name="description" content="丽丽影视剧大全免费为观众汇集热播剧集、经典影视与高分好剧，提供剧集推荐、剧情解析与追剧指南，随时随地轻松找到想看的影视剧内容。">
+<meta name="keywords" content="丽丽影视剧大全免费,热播剧集,影视剧推荐,免费看剧">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0b3ea8;
+  --accent:#f2994a;
+  --accent-soft:#fde3c8;
+  --ink:#1b2430;
+  --ink-soft:#4a5568;
+  --line:#e2e8f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,36,48,.08);
+  --shadow-hover:0 14px 34px rgba(27,36,48,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{
+  display:inline-block;padding:.7em 1.6em;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:600;border:none;cursor:pointer;
+  transition:.25s;font-size:.95rem;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font-size:1.28rem;font-weight:800;color:var(--brand);letter-spacing:.5px;display:flex;align-items:center;gap:8px}
+.logo .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main-nav ul{display:flex;gap:6px;align-items:center}
+nav.main-nav a{
+  padding:8px 14px;border-radius:8px;font-size:.94rem;color:var(--ink-soft);
+  font-weight:500;transition:.2s;display:inline-block;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:#eaf1ff;color:var(--brand);outline:none}
+.nav-toggle{
+  display:none;background:none;border:1.5px solid var(--line);border-radius:9px;
+  width:42px;height:42px;cursor:pointer;font-size:1.2rem;color:var(--ink);
+}
+@media(max-width:900px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    position:absolute;top:68px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.main-nav.open{max-height:420px}
+  nav.main-nav ul{flex-direction:column;padding:12px 20px 20px;gap:2px;align-items:stretch}
+  nav.main-nav a{padding:11px 12px;border-radius:9px}
+}
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#1f6feb 0%,#2b8bf0 55%,#38c0d9 100%);
+  color:#fff;padding:76px 0 84px;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+  background:rgba(255,255,255,.12);border-radius:50%;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:2.45rem;line-height:1.32;font-weight:800;margin-bottom:18px}
+.hero p.lead{font-size:1.06rem;opacity:.94;margin-bottom:26px;max-width:540px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.hero-tags span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);padding:5px 14px;border-radius:999px;font-size:.85rem}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero-actions .btn{background:#fff;color:var(--brand)}
+.hero-actions .btn:hover{background:var(--accent-soft);color:var(--brand-dark)}
+.hero-actions .btn.ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.hero-actions .btn.ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-poster{position:relative}
+.hero-poster img{border-radius:18px;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+.hero-poster .badge{
+  position:absolute;right:-12px;top:-14px;background:var(--accent);color:#fff;
+  padding:8px 16px;border-radius:999px;font-size:.82rem;font-weight:700;box-shadow:var(--shadow);
+}
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:34px}
+  .hero h1{font-size:1.9rem}
+  .hero{padding:56px 0 62px}
+  .hero-poster{max-width:420px;margin:0 auto}
+}
+/* Section base */
+section{padding:72px 0}
+.section-head{text-align:center;max-width:720px;margin:0 auto 44px}
+.section-head .kicker{color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:10px}
+.section-head h2{font-size:1.85rem;font-weight:800;margin-bottom:14px;line-height:1.4}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+@media(max-width:640px){
+  section{padding:52px 0}
+  .section-head h2{font-size:1.45rem}
+}
+/* Cards grid */
+.grid{display:grid;gap:24px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid-4,.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:.3s;display:flex;flex-direction:column;
+  border:1px solid var(--line);
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card .thumb{position:relative;overflow:hidden;aspect-ratio:16/9;background:#dbe5f3}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.45s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .thumb .tag{
+  position:absolute;left:12px;top:12px;background:rgba(31,111,235,.92);color:#fff;
+  font-size:.75rem;padding:4px 11px;border-radius:999px;font-weight:600;
+}
+.card .body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:1.08rem;font-weight:700;line-height:1.5}
+.card p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card .meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:12px}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;cursor:pointer;
+  padding:4px 13px;font-size:.82rem;color:var(--ink-soft);transition:.2s;display:inline-flex;gap:5px;align-items:center;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b45f14;font-weight:600}
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:36px}
+.filter-btn{
+  padding:8px 20px;border-radius:999px;border:1.5px solid var(--line);background:#fff;
+  cursor:pointer;font-size:.9rem;color:var(--ink-soft);transition:.2s;font-weight:500;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{max-width:520px;margin:0 auto 28px;display:flex;gap:10px}
+.search-wrap input{
+  flex:1;padding:12px 18px;border-radius:999px;border:1.5px solid var(--line);
+  font-size:.95rem;outline:none;transition:.2s;font-family:inherit;
+}
+.search-wrap input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.15)}
+.search-wrap button{border-radius:999px}
+.empty-tip{text-align:center;color:var(--ink-soft);padding:30px;font-size:.95rem;display:none}
+/* Feature list */
+.features{background:#fff}
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.feature{
+  padding:28px 22px;border-radius:var(--radius);background:var(--bg);
+  border:1px solid var(--line);transition:.3s;
+}
+.feature:hover{background:#eef4ff;border-color:#bcd2f8;transform:translateY(-4px)}
+.feature .ico{font-size:1.8rem;margin-bottom:12px;display:block}
+.feature h3{font-size:1.05rem;margin-bottom:8px}
+.feature p{font-size:.88rem;color:var(--ink-soft)}
+@media(max-width:1024px){.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.feature-grid{grid-template-columns:1fr}}
+/* Article / explore */
+.explore{background:#fff}
+.article-row{display:flex;gap:26px;padding:26px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.article-row:last-child{border-bottom:none}
+.article-row img{width:220px;height:140px;object-fit:cover;border-radius:12px;flex-shrink:0}
+.article-row h3{font-size:1.12rem;margin-bottom:8px}
+.article-row p{font-size:.92rem;color:var(--ink-soft);margin-bottom:10px}
+.article-row .meta{font-size:.82rem;color:#7d8798;display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:700px){
+  .article-row{flex-direction:column}
+  .article-row img{width:100%;height:auto;aspect-ratio:16/9}
+}
+/* FAQ */
+.faq-list{max-width:820px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 22px;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:14px;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:.3s;font-size:.85rem;color:var(--brand)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease;color:var(--ink-soft);font-size:.92rem}
+.faq-a p{padding:0 22px 20px}
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0b3ea8,#1f6feb);
+  color:#fff;border-radius:20px;padding:52px 40px;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{font-size:1.7rem;margin-bottom:14px}
+.cta-band p{opacity:.92;max-width:640px;margin:0 auto 26px}
+.cta-band .btn{background:#fff;color:var(--brand)}
+.cta-band .btn:hover{background:var(--accent-soft)}
+/* Footer */
+footer.site-footer{background:#121a28;color:#c3ccd9;padding:56px 0 24px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:36px}
+footer h4{color:#fff;font-size:1rem;margin-bottom:14px}
+footer a{color:#c3ccd9;font-size:.9rem;transition:.2s;display:inline-block;padding:3px 0}
+footer a:hover{color:#fff;transform:translateX(3px)}
+.footer-about p{font-size:.9rem;line-height:1.9;color:#9aa7b8}
+.footer-bottom{border-top:1px solid #253248;padding-top:20px;text-align:center;font-size:.82rem;color:#8894a6}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.footer-grid{grid-template-columns:1fr}}
+/* Back to top */
+#backTop{
+  position:fixed;right:22px;bottom:26px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.2rem;
+  box-shadow:var(--shadow-hover);display:none;z-index:60;transition:.25s;
+}
+#backTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:40px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 26px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.35s;z-index:99;box-shadow:var(--shadow-hover);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo"><span class="dot"></span>丽丽影视剧大全免费</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#recommend">热门推荐</a></li>
+        <li><a href="#category">分类精选</a></li>
+        <li><a href="#explore">追剧指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" style="padding-top:76px">
+    <div class="container hero-inner">
+      <div>
+        <h1>丽丽影视剧大全免费，陪你追遍每一部好剧</h1>
+        <p class="lead">丽丽影视剧大全免费汇集都市情感、悬疑探案、古装传奇与高分口碑之作，帮你从海量剧集中快速锁定下一部心动的作品，让每一次观剧都有值得回味的时光。</p>
+        <div class="hero-tags">
+          <span>热播剧集</span>
+          <span>经典重温</span>
+          <span>高分推荐</span>
+          <span>剧情解析</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#recommend" class="btn">立即查看热剧</a>
+          <a href="#category" class="btn ghost">浏览分类精选</a>
+        </div>
+      </div>
+      <div class="hero-poster">
+        <span class="badge">本周口碑精选</span>
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=760&q=80" alt="丽丽影视剧大全免费首页影院氛围与热播剧集推荐" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section class="features" id="why">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">为什么选择我们</span>
+        <h2>丽丽影视剧大全免费的四大贴心之处</h2>
+        <p>从选剧、追剧到回味，我们希望每一部作品都能被认真对待，让看剧变得简单而愉快。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="ico">🎬</span>
+          <h3>剧集更新及时</h3>
+          <p>紧跟播出节奏，热门剧集与经典老剧持续补充，丽丽影视剧大全免费让你不错过每一次更新。</p>
+        </div>
+        <div class="feature">
+          <span class="ico">🗂️</span>
+          <h3>分类清晰易找</h3>
+          <p>按题材、年代与口碑多维整理，想看什么都能快速定位，告别在茫茫片单中反复翻找。</p>
+        </div>
+        <div class="feature">
+          <span class="ico">💬</span>
+          <h3>剧情解析细致</h3>
+          <p>为热门剧集准备剧情梳理与看点点评，帮你提前了解作品风格，挑到真正合心意的那一部。</p>
+        </div>
+        <div class="feature">
+          <span class="ico">📱</span>
+          <h3>多端浏览顺畅</h3>
+          <p>手机、平板与电脑皆可舒适浏览，响应式排版带来流畅的观剧参考体验。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recommend -->
+  <section id="recommend">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">热门推荐</span>
+        <h2>丽丽影视剧大全免费精心挑选的热播剧目</h2>
+        <p>覆盖都市、悬疑、古装与治愈题材，点击分类或搜索关键词，快速找到你关心的那部剧。</p>
+      </div>
+
+      <div class="search-wrap">
+        <input type="text" id="searchInput" placeholder="搜索剧名、题材或关键词…" aria-label="搜索剧集">
+        <button class="btn" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="都市">都市情感</button>
+        <button class="filter-btn" data-filter="悬疑">悬疑探案</button>
+        <button class="filter-btn" data-filter="古装">古装传奇</button>
+        <button class="filter-btn" data-filter="治愈">治愈生活</button>
+      </div>
+
+      <div class="grid grid-3" id="dramaGrid">
+
+        <article class="card" data-cat="都市" data-title="城市微光 都市情感剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=80" alt="都市情感剧城市微光剧照与丽丽影视剧大全免费推荐" loading="lazy">
+            <span class="tag">都市情感</span>
+          </div>
+          <div class="body">
+            <h3>城市微光</h3>
+            <p>聚焦一线城市里三位年轻人的职场与情感选择，在灯火通明的夜晚讲述普通人的坚持与和解，是丽丽影视剧大全免费里口碑稳定的都市剧代表。</p>
+            <div class="meta">
+              <span>2026 · 40集</span>
+              <button class="like-btn" data-count="326">♡ <b>326</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="第七码头 悬疑探案剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=80" alt="悬疑探案剧第七码头剧照与丽丽影视剧大全免费剧情推荐" loading="lazy">
+            <span class="tag">悬疑探案</span>
+          </div>
+          <div class="body">
+            <h3>第七码头</h3>
+            <p>一桩旧案牵出整座港城的秘密，双线叙事层层递进，节奏紧凑不拖沓。喜欢推理的观众，可以在丽丽影视剧大全免费里找到完整看点解析。</p>
+            <div class="meta">
+              <span>2026 · 32集</span>
+              <button class="like-btn" data-count="512">♡ <b>512</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装" data-title="长安夜行 古装传奇剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=640&q=80" alt="古装传奇剧长安夜行剧照与丽丽影视剧大全免费古装推荐" loading="lazy">
+            <span class="tag">古装传奇</span>
+          </div>
+          <div class="body">
+            <h3>长安夜行</h3>
+            <p>以盛唐夜色为幕，讲述一群少年在古道与市井之间的成长与担当，服化道考究，画面氛围感强，是丽丽影视剧大全免费古装片单里的热门之选。</p>
+            <div class="meta">
+              <span>2025 · 46集</span>
+              <button class="like-btn" data-count="438">♡ <b>438</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈" data-title="小满厨房 治愈生活剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=640&q=80" alt="治愈生活剧小满厨房剧照与丽丽影视剧大全免费温情推荐" loading="lazy">
+            <span class="tag">治愈生活</span>
+          </div>
+          <div class="body">
+            <h3>小满厨房</h3>
+            <p>一间街角小馆，一群熟客，一日三餐里的温暖故事。节奏舒缓，适合下班后放松，在丽丽影视剧大全免费里深受生活剧观众喜爱。</p>
+            <div class="meta">
+              <span>2026 · 28集</span>
+              <button class="like-btn" data-count="274">♡ <b>274</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="雾中回声 悬疑探案剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509281373149-e957c6296406?auto=format&fit=crop&w=640&q=80" alt="悬疑探案剧雾中回声剧照与丽丽影视剧大全免费推理推荐" loading="lazy">
+            <span class="tag">悬疑探案</span>
+          </div>
+          <div class="body">
+            <h3>雾中回声</h3>
+            <p>山城迷雾之中，一段被遗忘的录音带成为揭开真相的钥匙。剧情反转密集，适合喜欢边看边推理的观众在丽丽影视剧大全免费中细细品味。</p>
+            <div class="meta">
+              <span>2025 · 24集</span>
+              <button class="like-btn" data-count="389">♡ <b>389</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-title="向南的阳台 都市情感剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=640&q=80" alt="都市情感剧向南的阳台剧照与丽丽影视剧大全免费都市推荐" loading="lazy">
+            <span class="tag">都市情感</span>
+          </div>
+          <div class="body">
+            <h3>向南的阳台</h3>
+            <p>三代同堂的老房改造，牵出一家人多年未解的心结。生活流叙事真挚细腻，是丽丽影视剧大全免费都市情感板块中颇受好评的作品。</p>
+            <div class="meta">
+              <span>2026 · 36集</span>
+              <button class="like-btn" data-count="301">♡ <b>301</b></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的剧集，换个关键词试试吧～</div>
+    </div>
+  </section>
+
+  <!-- Category -->
+  <section id="category" class="explore">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">分类精选</span>
+        <h2>按题材挑选，丽丽影视剧大全免费带你一键直达</h2>
+        <p>不同心情看不同剧，我们把丽丽影视剧大全免费中的作品按题材归纳，方便你按需挑选。</p>
+      </div>
+      <div class="grid grid-2">
+
+        <div class="card" style="padding:28px">
+          <h3 style="color:var(--brand);margin-bottom:10px">都市情感剧：在烟火气里看见自己</h3>
+          <p style="color:var(--ink-soft);font-size:.94rem;margin-bottom:12px">都市题材始终是丽丽影视剧大全免费里更新最稳定的品类之一。它关注职场抉择、家庭关系与代际沟通，把日常的琐碎拍出层次。挑选时不妨先看故事背景是否贴近自身经历，再决定是否深入追看。</p>
+          <p style="color:var(--ink-soft);font-size:.94rem">优秀的都市剧不会只制造冲突，而是给出温柔的答案。丽丽影视剧大全免费整理的多部都市作品中，许多都以细腻的情感推进打动观众，让人看完之后更愿意珍惜身边的人。</p>
+        </div>
+
+        <div class="card" style="padding:28px">
+          <h3 style="color:var(--brand);margin-bottom:10px">悬疑探案剧：逻辑严密才够过瘾</h3>
+          <p style="color:var(--ink-soft);font-size:.94rem;margin-bottom:12px">悬疑剧最怕剧情松散。一部好的悬疑剧会在开局埋下线索，中途反复误导，最后给出合理闭环。在丽丽影视剧大全免费中挑选这类作品时，可以留意编剧是否擅长多线叙事。</p>
+          <p style="color:var(--ink-soft);font-size:.94rem">节奏把控与细节考据同样关键。灯光明暗、道具位置、台词语气都可能藏着伏笔，值得观众暂停回看，这也是许多推理爱好者在丽丽影视剧大全免费反复重温的原因。</p>
+        </div>
+
+        <div class="card" style="padding:28px">
+          <h3 style="color:var(--brand);margin-bottom:10px">古装传奇剧：东方审美的长卷</h3>
+          <p style="color:var(--ink-soft);font-size:.94rem;margin-bottom:12px">古装剧的魅力在于完整的世界观与礼仪体系。服饰、建筑、器物共同构成可信的时代氛围。丽丽影视剧大全免费收录的古装作品往往在美术层面有明显追求。</p>
+          <p style="color:var(--ink-soft);font-size:.94rem">除了视觉，人物成长线也决定作品厚度。家国与个人之间的取舍，往往最能打动观众。正因如此，丽丽影视剧大全免费的古装板块常年保持高关注度。</p>
+        </div>
+
+        <div class="card" style="padding:28px">
+          <h3 style="color:var(--brand);margin-bottom:10px">治愈生活剧：慢下来，也很好</h3>
+          <p style="color:var(--ink-soft);font-size:.94rem;margin-bottom:12px">并非每一部剧都要紧绷神经。治愈系作品用轻缓的节奏、温暖的对话抚慰观众，适合通勤间隙或睡前观看。丽丽影视剧大全免费为这类作品单独开辟推荐位。</p>
+          <p style="color:var(--ink-soft);font-size:.94rem">做饭、散步、养花，这些生活的切片在镜头下变得有光泽。丽丽影视剧大全免费建议观众把这类作品当成日常陪伴，慢慢看不着急。</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Explore / guide -->
+  <section id="explore">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">追剧指南</span>
+        <h2>丽丽影视剧大全免费的观剧小贴士</h2>
+        <p>如何在一堆剧里挑到好作品？这里有几条实用经验，帮你少走弯路。</p>
+      </div>
+
+      <div class="article-row">
+        <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=520&q=80" alt="追剧指南与丽丽影视剧大全免费观剧建议" loading="lazy">
+        <div>
+          <h3>先看前三集：判断节奏与风格</h3>
+          <p>优秀的剧集通常在开场就建立清晰基调。前三集能否抓住注意力，往往决定了后续观感。在丽丽影视剧大全免费浏览作品简介时，可以先确认题材与主创阵容，再安排前三集的试看时间，效率会高很多。</p>
+          <div class="meta"><span>2026-11-28</span><span>阅读时长约 4 分钟</span></div>
+        </div>
+      </div>
+
+      <div class="article-row">
+        <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8efe85?auto=format&fit=crop&w=520&q=80" alt="剧集评分参考与丽丽影视剧大全免费口碑分析" loading="lazy">
+        <div>
+          <h3>评分之外，还要看评价分布</h3>
+          <p>平均分相同，作品类型的观众结构却可能完全不同。多看看中评区的意见，能更全面了解一部剧的真实口碑。丽丽影视剧大全免费在推荐时会综合播出反馈与观众讨论热度，帮助判断作品是否值得投入时间。</p>
+          <div class="meta"><span>2026-11-20</span><span>阅读时长约 3 分钟</span></div>
+        </div>
+      </div>
+
+      <div class="article-row">
+        <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=520&q=80" alt="追剧时间管理与丽丽影视剧大全免费看剧节奏建议" loading="lazy">
+        <div>
+          <h3>合理安排时长，追剧也追生活</h3>
+          <p>好看的作品容易让人一口气刷完，但适度节奏更能细品剧情。为自己设定每天的观剧时段，把丽丽影视剧大全免费当成查找与回顾的工具，而不是时间的黑洞，才是长久的追剧方式。</p>
+          <div class="meta"><span>2026-11-12</span><span>阅读时长约 5 分钟</span></div>
+        </div>
+      </div>
+
+      <div class="article-row">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=520&q=80" alt="经典剧集重温与丽丽影视剧大全免费片单整理" loading="lazy">
+        <div>
+          <h3>经典老剧，值得再看一遍</h3>
+          <p>同一个故事，不同年龄阶段看会有不同感受。许多曾在丽丽影视剧大全免费中出现的经典作品，如今重看依然动人。不妨整理一份个人片单，隔一段时间重温，收获往往超出预期。</p>
+          <div class="meta"><span>2026-11-05</span><span>阅读时长约 4 分钟</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <h2>把丽丽影视剧大全免费加入你的收藏夹</h2>
+        <p>无论今晚想看轻松的治愈日常，还是烧脑的悬疑推理，这里都能帮你找到合适的片单。收藏本页，随时回来发现新剧。</p>
+        <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+          <button class="btn" id="favBtn">☆ 收藏本站</button>
+          <button class="btn ghost" id="copyBtn" style="border-color:rgba(255,255,255,.7);color:#fff">复制链接分享</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于丽丽影视剧大全免费的问答</h2>
+        <p>初次使用常见疑问，这里一并为你解答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q">丽丽影视剧大全免费主要收录哪些类型的剧集？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>页面内容覆盖都市情感、悬疑探案、古装传奇与治愈生活等常见类型，并按题材做了分类整理，方便按心情和场景挑选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何快速找到想看的剧？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>可以使用热门推荐区的搜索框输入剧名或题材关键词，也可以点击分类按钮按题材筛选，页面会即时给出匹配结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">页面上的点赞按钮有什么用？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>点赞是本地交互反馈，点击后数字会实时增加并保存在当前浏览器中，方便你标记自己感兴趣的作品，不作为正式统计依据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">在手机上浏览体验如何？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>页面采用响应式布局，导航在窄屏下可折叠展开，卡片网格也会自动调整列数，保证在手机和平板上浏览顺畅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">剧集信息多久更新一次？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>推荐内容会按播出节奏持续补充和调整，热门新剧与经典作品会交替出现在推荐区，建议定期回来看看新的片单变化。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / about -->
+  <section id="contact" class="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">关于我们</span>
+        <h2>丽丽影视剧大全免费的内容理念</h2>
+        <p>我们希望做一个安静而可靠的剧集参考站，不喧哗，只把好内容好好讲清楚。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="feature" style="background:#fff">
+          <span class="ico">📝</span>
+          <h3>内容介绍扎实</h3>
+          <p>每部推荐作品都配有题材定位与看点说明，帮助读者快速判断是否合自己口味，减少无效试看。</p>
+        </div>
+        <div class="feature" style="background:#fff">
+          <span class="ico">🔍</span>
+          <h3>筛选逻辑透明</h3>
+          <p>按题材与关键词分类呈现，筛选结果即时反馈，让查找剧集成为一件轻松的事。</p>
+        </div>
+        <div class="feature" style="background:#fff">
+          <span class="ico">🤝</span>
+          <h3>尊重观众时间</h3>
+          <p>不堆砌无关信息，不做夸张描述，把篇幅留给真正有用的观剧建议与作品解析。</p>
+        </div>
+      </div>
+      <p style="text-align:center;color:var(--ink-soft);margin-top:34px;font-size:.92rem">
+        如需内容交流或推荐建议，欢迎通过页脚留言渠道与我们联系，丽丽影视剧大全免费会持续完善内容。
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>丽丽影视剧大全免费</h4>
+        <p>一个专注剧集推荐与观剧指南的内容站点，覆盖都市、悬疑、古装与治愈题材，帮助观众高效找到值得一看的影视作品。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#recommend">热门推荐</a></li>
+          <li><a href="#category">分类精选</a></li>
+          <li><a href="#explore">追剧指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#category">都市情感剧</a></li>
+          <li><a href="#category">悬疑探案剧</a></li>
+          <li><a href="#category">古装传奇剧</a></li>
+          <li><a href="#category">治愈生活剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助信息</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">关于我们</a></li>
+          <li><a href="#recommend">剧集搜索</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 丽丽影视剧大全免费 · 本站内容为剧集推荐与观剧参考，页面所涉作品信息仅为示例展示。
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"丽丽影视剧大全免费",
+  "url":"https://example.com/lili-drama",
+  "description":"丽丽影视剧大全免费汇集热播剧集、经典影视与高分好剧，提供剧集推荐、剧情解析与追剧指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"丽丽影视剧大全免费"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.textContent = '☰';
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 点赞
+  var likeButtons = document.querySelectorAll('.like-btn');
+  likeButtons.forEach(function(btn){
+    var stored = localStorage.getItem('like_' + (btn.dataset.count));
+    if(stored === '1'){
+      btn.classList.add('liked');
+      btn.innerHTML = '♥ <b>' + (parseInt(btn.dataset.count,10) + 1) + '</b>';
+    }
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var b = btn.querySelector('b');
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? base + 1 : base;
+      btn.innerHTML = (liked ? '♥ ' : '♡ ') + '<b>' + b.textContent + '</b>';
+      localStorage.setItem('like_' + btn.dataset.count, liked ? '1' : '0');
+      showToast(liked ? '已点赞，感谢喜欢' : '已取消点赞');
+    });
+  });
+
+  // 筛选 + 搜索
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#dramaGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catMatch = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var kw = keyword.trim().toLowerCase();
+      var textMatch = !kw || card.dataset.title.toLowerCase().indexOf(kw) > -1 || card.textContent.toLowerCase().indexOf(kw) > -1;
+      var ok = catMatch && textMatch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    keyword = searchInput.value;
+    applyFilter();
+    if(keyword.trim() && emptyTip.style.display !== 'none'){
+      showToast('没有匹配结果，试试其他关键词');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keyup', function(e){
+    if(e.key === 'Enter'){ doSearch(); }
+    else { keyword = searchInput.value; applyFilter(); }
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  if(localStorage.getItem('fav_site') === '1'){
+    favBtn.textContent = '★ 已收藏本站';
+  }
+  favBtn.addEventListener('click', function(){
+    var faved = localStorage.getItem('fav_site') === '1';
+    localStorage.setItem('fav_site', faved ? '0' : '1');
+    favBtn.textContent = faved ? '☆ 收藏本站' : '★ 已收藏本站';
+    showToast(faved ? '已取消收藏' : '已收藏，欢迎常来看看');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，去分享给剧友吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制，去分享给剧友吧'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.toggle('open');
+      answer.style.maxHeight = isOpen ? answer.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.style.display = window.scrollY > 420 ? 'block' : 'none';
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
